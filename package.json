@@ -10,9 +10,14 @@
   "dependencies": {
     "debug": "^4.3.1",
     "express": "^4.17.1",
-    "forge-convert-utils": "^3.6.0",
-    "forge-server-utils": "^8.3.2",
+    "forge-convert-utils": "^3.6.3",
+    "forge-server-utils": "^8.4.0",
     "fs-extra": "^10.0.0",
-    "sqlite3": "^5.0.2"
+    "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "adm-zip": "^0.6.1",
+    "tar": "^8.1.9",
+    "axios": "^0.36.0"
   }
 }
